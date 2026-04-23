@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useMemo } from 'react';
-import { Activity, ShieldCheck, Link, Unlink, Download, Database } from 'lucide-react';
+import { useState, useEffect, useMemo } from 'react';
+import { Activity, ShieldCheck, Link, Unlink, Database } from 'lucide-react';
 import { useBle } from './hooks/useBle';
 import { MonitoringCard } from './components/MonitoringCard';
 import { StatusBadge } from './components/StatusBadge';

@@ -1,3 +1,4 @@
+/// <reference types="web-bluetooth" />
 import { useState, useCallback, useRef } from 'react';
 
 export interface SensorData {
