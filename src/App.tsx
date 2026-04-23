@@ -93,10 +93,10 @@ function App() {
           <StatusBadge label={acousticStatus.label} color={acousticStatus.color} isBlinking={acousticStatus.blink} />
           <div style={{ marginTop: '24px' }}>
             <RealTimeChart 
-              title="Microphone Stream (dB)"
+              title="Microphone (dB)"
               data={dbHistory}
               labels={labels}
-              color="var(--primary)"
+              color="#00F5FF"
               minY={0}
               maxY={120}
             />
@@ -119,7 +119,7 @@ function App() {
               title="Myographic Potential (µV)"
               data={semgHistory}
               labels={labels}
-              color="var(--secondary)"
+              color="#7000FF"
               minY={0}
               maxY={5}
             />
@@ -139,10 +139,10 @@ function App() {
           <StatusBadge label={vibrationStatus.label} color={vibrationStatus.color} isBlinking={vibrationStatus.blink} />
           <div style={{ marginTop: '24px' }}>
             <RealTimeChart 
-              title="Mechanical Vibration (Hz)"
+              title="Vibration (Hz)"
               data={vibrationHistory}
               labels={labels}
-              color="var(--tertiary)"
+              color="#FFB800"
               minY={0}
               maxY={1000}
             />
