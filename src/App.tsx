@@ -41,7 +41,7 @@ function App() {
 
   // Acoustic Thresholds
   const acousticStatus = useMemo(() => {
-    if (data.db > 80) return { label: 'Abnormal Sound Alert', color: '#FF3B3B', blink: true };
+    if (data.db > 70) return { label: 'Abnormal Sound Alert', color: '#FF3B3B', blink: true };
     return { label: 'Normal Acoustic Level', color: '#00F5FF', blink: false };
   }, [data.db]);
 
